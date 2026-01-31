@@ -11,6 +11,14 @@ function format_name(first, last) {
   return last + ", " + first;
 }
 
+function assertEquals(actual, expected, description) {
+  if (actual === expected) {
+    console.log("PASS:", description);
+  } else {
+    console.log("FAIL:", description, "Expected:", expected, "Got:", actual);
+  }
+}
+
 function testFormatName() {
   // Test 1: normal input
   assertEquals(
